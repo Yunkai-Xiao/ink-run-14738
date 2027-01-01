@@ -1,0 +1,4 @@
+label,level,tick,health,score,best,hits,message,ok
+01-Title,1,0,5,0,0,0,0,1
+02-Launch,1,9,5,0,0,0,0,1
+PASS,InkLab
